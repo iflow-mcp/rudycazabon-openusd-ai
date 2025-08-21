@@ -10,18 +10,15 @@ from pathlib import Path
 
 import pytest
 
-# Add the server directory to the Python path
-sys.path.insert(0, str(Path(__file__).parent.parent))
+# Add the usd-mcp directory to the Python path
+sys.path.insert(0, str(Path(__file__).parent.parent.parent))
 
-# Import server components
-from server import server
-from tools.hierarchy import get_stage_hierarchy_tool
-from tools.inspect import inspect_prim_tool
-from tools.list_prims import (
-    find_prims_by_name_tool,
-    list_stage_prims_tool,
-)
-from tools.load_stage import load_usd_stage_tool
+# Now we can import from the server package
+from .. import server
+from server.tools.hierarchy import get_stage_hierarchy_tool
+from server.tools.inspect import inspect_prim_tool
+from server.tools.list_prims import list_stage_prims_tool
+from server.tools.load_stage import load_usd_stage_tool
 
 # Path to test USD file
 TEST_USD_FILE = str(Path(__file__).parent.parent.parent / "data" / "HelloWorld.usda")

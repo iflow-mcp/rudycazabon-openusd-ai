@@ -3,7 +3,6 @@
 from typing import Optional
 
 from mcp.server.fastmcp import FastMCP
-
 from tools.hierarchy import get_stage_hierarchy_tool
 from tools.inspect import inspect_prim_tool
 from tools.list_prims import find_prims_by_name_tool, list_stage_prims_tool
