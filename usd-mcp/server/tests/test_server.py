@@ -17,8 +17,7 @@ from server.tools.list_prims import list_stage_prims_tool
 from server.tools.load_stage import load_usd_stage_tool
 
 # Path to test USD file from tutorials
-TEST_USD_FILE = str(Path(__file__).parent.parent.parent / "data" / "HelloWorld.usda")
-
+TEST_USD_FILE = os.environ.get("TEST_USD_FILE", "C:/Users/rudyc/projects/usd-ai/usd-mcp/data/HelloWorld.usda")
 
 class TestUSDMCPServer:
     """Test cases for USD MCP server tools."""
