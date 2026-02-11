@@ -1,5 +1,5 @@
 [project]
-name = "usd-mcp"
+name = "iflow-mcp_rudycazabon-usd-mcp"
 version = "0.1.0"
 description = "A Model Context Protocol server for USD (Universal Scene Description) operations"
 readme = "README.md"
@@ -49,7 +49,6 @@ dependencies = [
     "pytest-testconfig==0.2.0",
     "python-dotenv==1.1.1",
     "python-multipart==0.0.20",
-    "pywin32==311",
     "pyyaml==6.0.2",
     "referencing==0.36.2",
     "rich==14.0.0",
@@ -66,17 +65,17 @@ dependencies = [
 ]
 
 [project.scripts]
-usd-mcp = "server.main:main"
+usd-mcp = "usd_mcp.server.main:main"
 
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["server"]
+packages = ["usd_mcp"]
 
 [tool.pyright]
-include = ["server"]
+include = ["usd-mcp.server"]
 venvPath = "."
 venv = ".venv"
 
